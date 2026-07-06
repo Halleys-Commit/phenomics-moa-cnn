@@ -1,0 +1,41 @@
+# ---- Data (LOCAL-ONLY MOAT — never commit) ----
+data/
+*.tif
+*.tiff
+*.zip
+*.csv
+*.parquet
+*.tsv
+*.npy
+*.npz
+
+# ---- Model artifacts / large outputs ----
+results/
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# ---- Secrets ----
+.env
+*.key
+credentials*
+
+# ---- Tooling / project context (keep OFF the public repo) ----
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+create_substack_figs.py
+
+# ---- Python junk ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# ---- OS ----
+Thumbs.db
+.DS_Store

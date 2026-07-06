@@ -1,0 +1,23 @@
+# GPU PyTorch (CUDA 12.1) — matches the known-good build on this machine (GTX 1080 Ti).
+# The cu121 extra-index-url is REQUIRED or pip will not find the +cu121 wheels.
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+
+# Numerics / data
+numpy==2.2.6
+pandas==2.2.3
+scikit-learn==1.7.2
+
+# Imaging
+scikit-image==0.24.0
+tifffile==2024.8.30
+pillow==11.0.0
+
+# Plotting / notebooks
+matplotlib==3.9.2
+tqdm==4.66.5
+pyyaml==6.0.2
+requests==2.32.3
+jupyter
+ipykernel
